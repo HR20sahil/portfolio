@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sahil | One-page websites for local businesses</title>
+  <meta name="description" content="Sahil builds clean, responsive one-page websites for small businesses, tutors, coaching institutes and local service providers.">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header and navigation -->
+  <header>
+    <div class="wrap bar">
+      <a class="logo" href="#home">Sahil</a>
+      <button id="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav id="nav">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#work">Demo work</a>
+        <a href="#process">Process</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero -->
+    <section id="home" class="wrap hero">
+      <div>
+        <h1>A clear one-page website for your local business</h1>
+        <p class="lead">I build clean, responsive one-page websites for small businesses, tutors, coaching institutes, and local service providers.</p>
+        <p>I’m an early-career developer and first-year student. The projects here are demos, so you can judge the work itself.</p>
+        <div class="actions">
+          <a class="btn" href="#work">View demo work</a>
+          <a class="btn ghost" href="#contact">Contact me</a>
+        </div>
+      </div>
+      <!-- Decorative phone preview, drawn with CSS -->
+      <div class="phone" aria-hidden="true">
+        <b>Your business name</b>
+        <span class="block tall">What you offer</span>
+        <span class="block">Timings and location</span>
+        <span class="block">Prices or courses</span>
+        <span class="block chat">Enquire on WhatsApp</span>
+      </div>
+    </section>
+
+    <!-- 2. About -->
+    <section id="about" class="wrap split">
+      <h2>About me</h2>
+      <div>
+        <p>I’m Sahil, a first-year B.Tech CSE (AI &amp; ML) student based in India. I’m learning web engineering, Python, and data structures and algorithms.</p>
+        <p>I build practical websites with AI-assisted workflows, using Claude and VS Code to prototype and test.</p>
+        <ul class="tags" aria-label="Skills and tools">
+          <li>HTML</li><li>CSS</li><li>JavaScript</li><li>React</li><li>Vite</li><li>Tailwind CSS</li><li>Lucide Icons</li><li>Git</li><li>GitHub Pages</li><li>AI-assisted prototyping</li><li>QA testing</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 3. Services -->
+    <section id="services" class="wrap split">
+      <h2>Services</h2>
+      <dl class="rows">
+        <div><dt>Responsive one-page websites</dt><dd>One page that reads well on phones, tablets and laptops.</dd></div>
+        <div><dt>Course and service landing pages</dt><dd>Present your classes or services with a clear way to enquire.</dd></div>
+        <div><dt>WhatsApp and enquiry integration</dt><dd>A chat link or simple enquiry form so visitors can reach you.</dd></div>
+        <div><dt>GitHub Pages deployment</dt><dd>Your static site published online and handed over to you.</dd></div>
+      </dl>
+    </section>
+
+    <!-- 4. Demo projects -->
+    <section id="work" class="wrap">
+      <h2>Demo work</h2>
+      <p>Both are practice projects for example businesses, not client work.</p>
+      <div class="projects">
+        <article class="project">
+          <span class="badge">Demo Project</span>
+          <h3>BrightPath Tutorials</h3>
+          <dl>
+            <dt>Type of business</dt><dd>Private tutoring (Mathematics &amp; Science for Classes 9–12)</dd>
+            <dt>What I built</dt><dd>Responsive one-page site with navigation, hero, tutor overview, subjects, why choose us, contact section, and footer</dd>
+            <dt>Technologies used</dt><dd>HTML, CSS, JavaScript, GitHub Pages</dd>
+          </dl>
+          <a class="btn" href="https://hr20sahil.github.io/brightpath-tutorials/" target="_blank" rel="noopener">Open BrightPath demo</a>
+        </article>
+        <article class="project">
+          <span class="badge">Demo Project</span>
+          <h3>Apex Learning Centre</h3>
+          <dl>
+            <dt>Type of business</dt><dd>Competitive exam coaching institute (JEE, NEET, Foundation)</dd>
+            <dt>What I built</dt><dd>Modern editorial site with sticky header, hero, interactive course filter tabs, 4-step teaching approach, faculty cards, and validated enquiry form</dd>
+            <dt>Technologies used</dt><dd>React, Vite, Tailwind CSS, Lucide Icons, GitHub Pages</dd>
+          </dl>
+          <a class="btn" href="https://hr20sahil.github.io/apex-learning-centre/" target="_blank" rel="noopener">Open Apex demo</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. Process -->
+    <section id="process" class="wrap">
+      <h2>How I work</h2>
+      <ol class="steps">
+        <li><h3>Requirements and scope</h3><p>We agree on sections, content and what’s excluded.</p></li>
+        <li><h3>Build and responsive check</h3><p>I build the page and test it on different screen sizes.</p></li>
+        <li><h3>Preview and feedback</h3><p>You review a preview and send your changes.</p></li>
+        <li><h3>GitHub Pages handover</h3><p>I publish the site and share the files.</p></li>
+      </ol>
+    </section>
+
+    <!-- 6. Pricing -->
+    <section id="pricing" class="wrap split">
+      <h2>Pricing</h2>
+      <div class="price">
+        <h3>Starter one-page site</h3>
+        <p class="amount">Starting at ₹999</p>
+        <ul>
+          <li>One-page site with up to 5 sections</li>
+          <li>Mobile-friendly layout</li>
+          <li>WhatsApp or contact link</li>
+          <li>1 revision round</li>
+          <li>GitHub Pages hosting</li>
+        </ul>
+        <p class="note">Not included: backend or database, online payments, custom domains. Extra sections or revisions are quoted separately.</p>
+        <a class="btn" href="#contact">Ask about this package</a>
+      </div>
+    </section>
+
+    <!-- 7. Contact -->
+    <section id="contact" class="wrap split">
+      <div>
+        <h2>Contact</h2>
+        <!-- Replace these placeholders with your real details -->
+        <p>Phone: +91 XXXXX XXXXX<br>WhatsApp: +91 XXXXX XXXXX<br>Email: <a href="mailto:your.email@example.com">your.email@example.com</a></p>
+        <p><a href="https://github.com/hr20sahil" target="_blank" rel="noopener">See my GitHub</a></p>
+      </div>
+      <form id="enquiry">
+        <label for="name">Your name</label>
+        <input id="name" name="name" autocomplete="name" required>
+        <label for="business">Business type</label>
+        <input id="business" name="business" placeholder="Tutor, salon, repair shop" required>
+        <label for="message">What do you need?</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+        <button class="btn" type="submit">Send on WhatsApp</button>
+        <p id="status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <p>© 2026 Sahil. <a href="#home">Back to top</a></p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

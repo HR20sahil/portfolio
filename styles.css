@@ -1,0 +1,100 @@
+/* Colours: change these to restyle the whole site */
+:root {
+  --bg: #f5f7fb; --card: #ffffff; --ink: #14213d; --muted: #4a5672;
+  --accent: #2b44c7; --on-accent: #ffffff; --line: #d8deea; --wa: #146c43;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #101728; --card: #19223a; --ink: #edf1fa; --muted: #b4bed6;
+    --accent: #9fb0ff; --on-accent: #101728; --line: #303b59; --wa: #7ddaa8;
+    color-scheme: dark;
+  }
+}
+
+/* Base */
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { background: var(--bg); color: var(--ink); font: 17px/1.6 Figtree, system-ui, sans-serif; }
+h1, h2, h3 { font-family: "Bricolage Grotesque", system-ui, sans-serif; line-height: 1.15; }
+h1 { font-size: clamp(2.3rem, 6vw, 4rem); font-weight: 800; }
+h2 { font-size: clamp(1.7rem, 4vw, 2.3rem); margin-bottom: 16px; }
+h3 { font-size: 1.25rem; margin-bottom: 8px; }
+p { margin-bottom: 14px; max-width: 65ch; }
+a { color: var(--accent); }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.wrap { width: min(1080px, 100% - 40px); margin-inline: auto; }
+section.wrap { padding-block: 56px; border-bottom: 1px solid var(--line); }
+
+/* Header */
+header { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); }
+.bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; min-height: 64px; }
+.logo { font: 800 1.4rem "Bricolage Grotesque", sans-serif; color: var(--ink); text-decoration: none; }
+nav { display: flex; gap: 22px; }
+nav a { color: var(--ink); text-decoration: none; }
+nav a:hover { color: var(--accent); }
+#menu-btn { display: none; }
+
+/* Buttons */
+.btn, #menu-btn {
+  display: inline-block; padding: 11px 20px; border: 2px solid var(--accent); border-radius: 8px;
+  background: var(--accent); color: var(--on-accent); font: 600 1rem Figtree, sans-serif;
+  text-decoration: none; cursor: pointer;
+}
+.ghost { background: transparent; color: var(--accent); }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+
+/* Hero with phone preview */
+.hero { display: grid; grid-template-columns: 1.5fr 1fr; gap: 48px; align-items: center; }
+.hero h1 { margin-bottom: 20px; }
+.lead { font-size: 1.25rem; }
+.phone { display: grid; gap: 10px; width: min(260px, 100%); justify-self: center; padding: 28px 16px; border: 8px solid var(--ink); border-radius: 36px; background: var(--card); }
+.block { padding: 14px; border: 1px dashed var(--line); border-radius: 8px; color: var(--muted); font-size: .9rem; }
+.tall { padding-block: 42px; }
+.chat { border: 2px solid var(--wa); color: var(--wa); font-weight: 600; text-align: center; }
+
+/* Two-column sections */
+.split { display: grid; grid-template-columns: 1fr 2fr; gap: 32px; }
+.tags { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; list-style: none; }
+.tags li, .badge { padding: 4px 12px; border: 1px solid var(--line); border-radius: 20px; font-size: .9rem; }
+.rows div { padding-block: 14px; border-top: 1px solid var(--line); }
+dt { font-weight: 600; }
+dd { color: var(--muted); }
+
+/* Projects */
+.projects { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 20px; }
+.project { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; padding: 24px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
+.project dd { margin-bottom: 10px; }
+.project .btn { margin-top: auto; }
+.badge { border: 2px solid var(--accent); color: var(--accent); font-weight: 600; }
+
+/* Process: a real sequence, so numbered */
+.steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; padding: 0; list-style: none; counter-reset: step; }
+.steps li { counter-increment: step; border-top: 3px solid var(--accent); padding-top: 14px; }
+.steps li::before { content: counter(step); font: 800 2rem "Bricolage Grotesque", sans-serif; color: var(--accent); }
+
+/* Pricing */
+.price { max-width: 520px; padding: 28px; background: var(--card); border: 2px solid var(--accent); border-radius: 14px; }
+.amount { font: 800 2rem "Bricolage Grotesque", sans-serif; }
+.price ul { padding-left: 20px; margin-bottom: 16px; }
+.note { color: var(--muted); font-size: .95rem; }
+
+/* Contact form */
+form { display: grid; gap: 8px; align-content: start; grid-column: 2; }
+.split > form { grid-column: auto; }
+input, textarea { width: 100%; padding: 11px; border: 1px solid var(--muted); border-radius: 8px; background: var(--card); color: var(--ink); font: inherit; }
+footer { padding-block: 28px; color: var(--muted); }
+
+/* Tablet and mobile */
+@media (max-width: 800px) {
+  .hero, .split, .projects { grid-template-columns: 1fr; }
+  .steps { grid-template-columns: 1fr 1fr; }
+  /* The menu only collapses when JavaScript is running */
+  .js #menu-btn { display: block; padding: 6px 14px; }
+  .js nav { display: none; }
+  nav { flex-direction: column; width: 100%; gap: 4px; padding-bottom: 14px; }
+  nav a { padding: 6px 0; }
+  .js nav.open { display: flex; }
+}
+@media (max-width: 480px) { .steps { grid-template-columns: 1fr; } }
